@@ -1,4 +1,5 @@
 {
+  "buildCommand": "",
   "framework": "vite",
   "cleanUrls": true,
   "rewrites": [
